@@ -1,6 +1,7 @@
 ## Athanasios Tsounakis
 
 **Power Systems Engineer** — BESS integration · SCADA / PPC · hardware-in-the-loop simulation
+
 Piraeus, Greece
 
 I work on the control and simulation layer between renewable energy hardware and the grid — designing battery storage integration and plant controllers, and building the hardware-in-the-loop rigs used to validate them in software before deployment. My work spans project delivery in industry and applied research on power-system resilience.
