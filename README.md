@@ -1,16 +1,17 @@
 ## Athanasios Tsounakis
 
 **R&D Power Systems Engineer** · BESS integration · SCADA / PPC · hardware-in-the-loop simulation
-                                                                                                           Greece
+
+Based in Piraeus, Greece.
 
 I work on the control and simulation layer between renewable energy hardware and the grid: battery storage integration, plant controllers, and the hardware-in-the-loop rigs used to validate them in software before deployment.
 
 - **Industry:** energy management and power plant control for RES Power Plants with embedded Storage System (PV with Battery ESS).
 - **Research:** wildfire ignition risk assessment and correlation with the operation state of Distribution System LV & MV bare overhead lines.                                             
 ### Featured work
-- **[hybrid-pv-bess-hil-simulator](https://github.com/tsoun/hybrid-pv-bess-hil-simulator)** - A hardware-in-the-loop
+- **[hybrid-pv-bess-hil-simulator](https://github.com/tsoun/hybrid-pv-bess-hil-simulator)** - A .NET 8 soft hardware-in-the-loop
 simulator for combined photovoltaic and storage systems.
-- **[bess-hil-simulator](https://github.com/tsoun/bess-hil-simulator)** - A .NET 8 hardware-in-the-loop simulator for battery energy storage systems, modelling discrete-time plant dynamics (first-order lag), transport delay, and
+- **[bess-hil-simulator](https://github.com/tsoun/bess-hil-simulator)** - A .NET 8 soft hardware-in-the-loop simulator for battery energy storage systems, modelling discrete-time plant dynamics (first-order lag), transport delay, and
 reactive-power limits.
 - **[Fire-Warning-Mapping-Tool](https://github.com/tsoun/Fire-Warning-Mapping-Tool-Considering-Weather-And-Electrical-Network-Conditions)** - A wildfire warning tool that maps ignition risk from combined weather and electrical-network conditions.
 - **[HilAutomationSuite](https://github.com/tsoun/hil-automation-suite)** - Automated setpoint-response tests for a
